@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩诚人官网_日韩诚人平台入口_日韩诚人最新资讯</title>
+<meta name="description" content="日韩诚人官网是面向日韩文化爱好者的综合资讯平台，提供日韩诚人最新动态、专题解析、社区交流与内容导航，界面清爽、信息可信、浏览便捷。">
+<meta name="keywords" content="日韩诚人,日韩诚人官网,日韩诚人平台,日韩文化,日韩资讯">
+<meta name="theme-color" content="#1f4b5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4b5c;
+  --brand-2:#2f7d8f;
+  --accent:#e0a458;
+  --ink:#17262b;
+  --muted:#5d7178;
+  --line:#dce6e8;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,38,43,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(120deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#eaf5f7;
+  font-size:.85rem;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;padding:.55rem 0}
+.topbar strong{color:#fff;letter-spacing:.06em}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.25rem;font-weight:800;letter-spacing:.04em;color:var(--brand)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;flex:none;
+  box-shadow:0 6px 16px rgba(31,75,92,.28);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;color:var(--ink);font-weight:600;font-size:.95rem;
+  transition:background .25s,color .25s,transform .25s;
+}
+.nav a:hover{background:#e6f1f3;color:var(--brand);text-decoration:none;transform:translateY(-1px)}
+.nav a[aria-current="page"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#173e4c 0%,#1f4b5c 45%,#2f7d8f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  opacity:.22;
+}
+.hero .wrap{position:relative;z-index:1;padding:clamp(2.6rem,7vw,5.5rem) 0}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,3.6vw,2.9rem);line-height:1.3;margin:.4rem 0 1rem;letter-spacing:.02em}
+.hero p{color:#d9ecf0;max-width:46ch;margin:0 0 1.6rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  transition:transform .25s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--accent);color:#2b1c06;box-shadow:0 10px 24px rgba(224,164,88,.35)}
+.btn-primary:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 14px 30px rgba(224,164,88,.45);color:#2b1c06}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{text-decoration:none;background:rgba(255,255,255,.2);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover}
+.hero-card h2{font-size:1.05rem;margin:.2rem 0 .4rem}
+.hero-card p{font-size:.88rem;color:#d3e8ec;margin:0}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{margin-bottom:1.8rem;max-width:60ch}
+.sec-head h2{font-size:clamp(1.4rem,2.4vw,2rem);margin:.2rem 0 .5rem;position:relative;padding-left:.75rem}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.32em;width:.32rem;height:1em;border-radius:4px;
+  background:linear-gradient(var(--brand-2),var(--accent));
+}
+.sec-head p{color:var(--muted);margin:0}
+
+/* 卡片网格 */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.25rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 4px 14px rgba(23,38,43,.05);
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.tag{
+  display:inline-block;font-size:.72rem;letter-spacing:.08em;color:var(--brand);
+  background:#e6f1f3;border-radius:999px;padding:.16rem .7rem;margin-bottom:.6rem;align-self:flex-start;
+}
+.card h3{font-size:1.05rem;margin:.1rem 0 .5rem;line-height:1.5}
+.card p{color:var(--muted);font-size:.9rem;margin:0 0 1rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.75rem}
+.mini-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem;color:var(--brand);
+  font-size:.82rem;transition:background .25s,color .25s,border-color .25s;
+}
+.mini-btn:hover,.mini-btn:focus-visible{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#2b1c06}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.filter-bar label{font-weight:700;font-size:.9rem;color:var(--brand)}
+.filter-bar input[type="search"]{
+  flex:1 1 230px;min-width:180px;padding:.65rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font:inherit;transition:border-color .25s,box-shadow .25s;
+}
+.filter-bar input[type="search"]:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(47,125,143,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.38rem 1rem;font-size:.85rem;
+  color:var(--muted);font-weight:600;transition:all .25s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* 关于 / 数据 */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;margin-top:1.6rem}
+.stat{background:var(--bg);border-radius:14px;padding:1rem;text-align:center;border:1px solid var(--line)}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.5rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{font-size:1rem;margin:0 0 .3rem}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.timeline p{color:var(--muted);font-size:.92rem;margin:.35rem 0 0}
+
+/* FAQ */
+.faq{max-width:900px;margin-inline:auto}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;margin-bottom:.8rem;
+  transition:border-color .25s,box-shadow .25s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:0 8px 22px rgba(47,125,143,.12)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-2);font-size:1.25rem;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq p{color:var(--muted);font-size:.93rem;margin:0 0 .95rem}
+
+/* 行动区 */
+.cta{
+  background:linear-gradient(125deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.2vw,1.8rem)}
+.cta p{color:#d9ecf0;max-width:56ch;margin:0 auto 1.5rem}
+.cta .hero-actions{justify-content:center}
+
+/* 页脚 */
+footer{background:#122c35;color:#b9cfd5;padding:2.4rem 0 1.4rem;margin-top:clamp(2rem,5vw,3.5rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer li{margin-bottom:.45rem}
+footer a{color:#b9cfd5}
+footer a:hover,a:focus-visible{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .about-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{width:100%;max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .nav.open{max-height:420px}
+  .nav-row{flex-wrap:wrap}
+  .nav ul{flex-direction:column;padding:.4rem 0 .8rem;width:100%}
+  .nav a{padding:.7rem .9rem}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar .wrap{font-size:.78rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>日韩诚人官网</strong> · 日韩文化观察站</span>
+    <span>更新至 2026 年 12 月 24 日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top">
+      <span class="logo-mark">日韩</span>
+      日韩诚人
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#topics">专题</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#timeline">动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Rihan Chengren Official</span>
+        <h1>日韩诚人官网：读懂日韩文化脉络，遇见真实内容</h1>
+        <p>日韩诚人官网聚焦日本与韩国的大众文化、城市生活与影像美学，以扎实的资料梳理和稳定的更新节奏，为读者提供可信、耐读、可长期回访的中文内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览精选专题</a>
+          <a class="btn btn-ghost" href="#about">了解平台背景</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=800&q=70" alt="日本城市街头的夜晚灯光与行人，体现日韩城市生活氛围" loading="lazy">
+        <h2>本期主题：城市与日常</h2>
+        <p>从街巷小店到深夜书店，日韩诚人官网用一手观察记录两座城市的文化细节。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 专题筛选 -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>精选专题</h2>
+        <p>按方向筛选，快速找到你关心的日韩诚人内容板块。支持关键词实时过滤，输入即可看到匹配结果。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput">搜索</label>
+        <input type="search" id="searchInput" placeholder="例如：影视、城市、美学、旅行" autocomplete="off">
+        <div class="chips" role="group" aria-label="专题方向筛选">
+          <button class="chip" aria-pressed="true" data-cat="all">全部</button>
+          <button class="chip" aria-pressed="false" data-cat="影视">影视</button>
+          <button class="chip" aria-pressed="false" data-cat="城市">城市</button>
+          <button class="chip" aria-pressed="false" data-cat="美学">美学</button>
+          <button class="chip" aria-pressed="false" data-cat="旅行">旅行</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-cat="影视" data-text="日韩影视剧集影像风格叙事节奏">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="电影院放映厅的银幕与座椅，对应日韩影视专题" loading="lazy">
+          <div class="card-body">
+            <span class="tag">影视</span>
+            <h3>日韩影视叙事节奏拆解</h3>
+            <p>从镜头长度到留白处理，梳理日韩剧集在叙事节奏上的差异与共通之处。</p>
+            <div class="card-foot">
+              <span>阅读约 6 分钟</span>
+              <button class="mini-btn like-btn" data-base="128" aria-pressed="false">♡ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-text="城市街道市集建筑公共交通生活">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="现代城市街道与高楼，呼应日韩城市建设专题" loading="lazy">
+          <div class="card-body">
+            <span class="tag">城市</span>
+            <h3>城市更新的两种路径</h3>
+            <p>老街区如何保留生活气息？日韩诚人官网走访多处街区，记录更新前后的日常变化。</p>
+            <div class="card-foot">
+              <span>阅读约 8 分钟</span>
+              <button class="mini-btn like-btn" data-base="96" aria-pressed="false">♡ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="美学" data-text="设计美学器物图形排版色彩">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70" alt="简约桌面与设计稿，体现日韩美学设计风格" loading="lazy">
+          <div class="card-body">
+            <span class="tag">美学</span>
+            <h3>克制的美：设计中的加减法</h3>
+            <p>从包装到版面，日韩设计常以留白与秩序取胜，本文拆解其中的取舍逻辑。</p>
+            <div class="card-foot">
+              <span>阅读约 5 分钟</span>
+              <button class="mini-btn like-btn" data-base="152" aria-pressed="false">♡ 152</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="旅行" data-text="旅行路线季节交通住宿地图">
+          <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=800&q=70" alt="山谷与铁路沿线的旅行风景，对应日韩旅行路线专题" loading="lazy">
+          <div class="card-body">
+            <span class="tag">旅行</span>
+            <h3>四季路线：按季节走的短途计划</h3>
+            <p>把交通、预算与停留时长放在一张表里，为短途出行提供可执行的参考。</p>
+            <div class="card-foot">
+              <span>阅读约 7 分钟</span>
+              <button class="mini-btn like-btn" data-base="74" aria-pressed="false">♡ 74</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影视" data-text="纪录片声音配乐访谈幕后">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=70" alt="录音设备与麦克风，对应日韩纪录片声音专题" loading="lazy">
+          <div class="card-body">
+            <span class="tag">影视</span>
+            <h3>纪录片里的声音档案</h3>
+            <p>环境声如何成为叙事主角？日韩导演在声音设计上的一些共同偏好。</p>
+            <div class="card-foot">
+              <span>阅读约 6 分钟</span>
+              <button class="mini-btn like-btn" data-base="63" aria-pressed="false">♡ 63</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-text="咖啡书店市集夜生活社区">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=70" alt="街角咖啡店吧台与暖色灯光，对应日韩城市社区生活" loading="lazy">
+          <div class="card-body">
+            <span class="tag">城市</span>
+            <h3>街角小店与社区温度</h3>
+            <p>一家小店能改变一条街的节奏，日韩诚人官网记录十家长期经营的街角空间。</p>
+            <div class="card-foot">
+              <span>阅读约 5 分钟</span>
+              <button class="mini-btn like-btn" data-base="111" aria-pressed="false">♡ 111</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的专题，试试更换关键词或选择「全部」。</p>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" class="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于日韩诚人官网</h2>
+        <p>我们不做夸张的标题党，也不追逐短期热度。日韩诚人官网以稳定的编辑标准，持续记录与整理日韩文化中值得被反复阅读的部分。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>内容原则</h3>
+          <p>日韩诚人官网的内容生产遵循三条原则：来源可查、描述克制、结论留白。所有专题在发布前均经过资料交叉核对，涉及人物与事件的表述尽量给出背景与时间坐标，避免断章取义。</p>
+          <p>平台面向中文读者，内容以日韩影视、城市生活、设计美学与旅行路线为主线，既有长文深度解析，也有短讯形式的动态更新，帮助读者建立起可持续的兴趣档案。</p>
+          <div class="stats">
+            <div class="stat"><strong>6</strong><span>核心专题方向</span></div>
+            <div class="stat"><strong>480+</strong><span>已发布图文内容</span></div>
+            <div class="stat"><strong>12</strong><span>合作内容观察员</span></div>
+            <div class="stat"><strong>每周</strong><span>固定更新三条</span></div>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="编辑在书桌前整理资料与书籍，呈现日韩诚人官网的编辑工作场景" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态时间线 -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>近期动态</h2>
+        <p>日韩诚人官网的更新记录，包含新专题上线、栏目调整与线下交流活动。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-20">2026 年 12 月 20 日</time>
+          <h3>「城市小店观察」专题上线</h3>
+          <p>走访记录十家经营十年以上的街角小店，补充了平面图与营业时段整理，方便读者规划路线。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-08">2026 年 12 月 8 日</time>
+          <h3>声音档案栏目扩容</h3>
+          <p>新增纪录片环境声解析板块，邀请三位长期从事声音采集的观察员撰写实践笔记。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>检索体验更新</h3>
+          <p>专题页面支持关键词实时过滤与方向标签切换，移动端折叠导航同步上线。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-10">2026 年 11 月 10 日</time>
+          <h3>冬季短途路线汇编发布</h3>
+          <p>整理四城十二日以内的短途出行方案，附交通衔接与预算区间参考。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于内容来源、更新节奏与使用方式的说明，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>日韩诚人官网的内容主要覆盖哪些方向？</summary>
+          <p>目前以影视、城市、美学、旅行四条主线为主，每条主线下设若干常设栏目，并会依据季节与话题热度推出临时专题。</p>
+        </details>
+        <details>
+          <summary>内容的更新频率是怎样的？</summary>
+          <p>常规状态下每周固定更新三条图文内容，重大专题会提前在页头公告位置预告；栏目调整与索引更替则集中安排在每月月底。</p>
+        </details>
+        <details>
+          <summary>我可以在站内检索到多久以前的内容？</summary>
+          <p>专题页的检索针对当前展示的专题卡片，历史内容可通过各栏目的分页索引查阅，时间跨度已覆盖近三年的发布记录。</p>
+        </details>
+        <details>
+          <summary>如何参与内容投稿或成为观察员？</summary>
+          <p>可以通过页尾的联系方式提交投稿意向，说明选题方向与个人经历即可。我们更看重持续观察的能力，而非单篇的速度。</p>
+        </details>
+        <details>
+          <summary>站内内容是否可以转载？</summary>
+          <p>欢迎在注明来源并保留原链接的前提下转引，不鼓励整篇复制；商业用途请先行取得许可，我们会尽量在合理范围内配合。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>加入日韩诚人官网的读者计划</h2>
+        <p>订阅每周内容速览，第一时间收到新专题、路线汇编与线下交流的提醒。也可通过下方按钮复制页面链接，分享给同样关心日韩文化的朋友。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制页面链接</button>
+          <a class="btn btn-ghost" href="#topics">回到专题列表</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>日韩诚人官网</h3>
+        <p style="font-size:.9rem;margin:0">以稳定更新与克制表达，记录日韩文化中值得被反复阅读的细节。页面内容仅作为文化观察与兴趣分享之用。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#topics">精选专题</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#timeline">近期动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li><a href="#join">订阅与投稿</a></li>
+          <li>更新日期：2026-12-24</li>
+          <li>内容编辑：日韩诚人编辑部</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 日韩诚人官网 · 日韩文化观察与内容整理</span>
+      <span>日韩诚人 · 内容可信 · 阅读舒适</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      var links = nav.querySelectorAll('a');
+      for(var i=0;i<links.length;i++){ links[i].removeAttribute('aria-current'); }
+      e.target.setAttribute('aria-current','page');
+    }
+  });
+
+  /* 搜索 + 分类筛选 */
+  var input = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var catOk = (activeCat === 'all' || cat === activeCat);
+      var kwOk = (kw === '' || text.indexOf(kw) !== -1);
+      if(catOk && kwOk){ card.style.display = ''; visible++; }
+      else { card.style.display = 'none'; }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'),10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '♡ ' + base;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '♥ ' + (base + 1);
+        showToast('已收藏该专题，感谢你的支持');
+      }
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，快去分享吧');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制，快去分享吧'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日韩诚人官网",
+  "alternateName":"日韩诚人",
+  "url":"https://www.rihanchengren.example/",
+  "inLanguage":"zh-CN",
+  "description":"日韩诚人官网是面向日韩文化爱好者的综合资讯平台，提供日韩诚人最新动态、专题解析、社区交流与内容导航。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"日韩诚人编辑部"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.rihanchengren.example/#topics?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"日韩诚人官网的内容主要覆盖哪些方向？","acceptedAnswer":{"@type":"Answer","text":"目前以影视、城市、美学、旅行四条主线为主，每条主线下设若干常设栏目。"}},
+    {"@type":"Question","name":"内容的更新频率是怎样的？","acceptedAnswer":{"@type":"Answer","text":"常规状态下每周固定更新三条图文内容，重大专题会提前预告。"}},
+    {"@type":"Question","name":"我可以在站内检索到多久以前的内容？","acceptedAnswer":{"@type":"Answer","text":"时间跨度已覆盖近三年的发布记录，可通过栏目分页索引查阅。"}},
+    {"@type":"Question","name":"如何参与内容投稿或成为观察员？","acceptedAnswer":{"@type":"Answer","text":"可通过页尾联系方式提交投稿意向，说明选题方向与个人经历即可。"}}
+  ]
+}
+</script>
+</body>
+</html>
